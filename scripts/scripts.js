@@ -1,4 +1,4 @@
-const card = document.querySelector(".card");
+const card = document.querySelector(".matchingcard");
 const frontside = document.querySelector(".front");
 const backside = document.querySelector(".back");
 const toggleButton = document.querySelector(".toggle")

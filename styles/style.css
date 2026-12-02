@@ -1,20 +1,22 @@
-.card {
+.matchingcard {
     position: center;
-}
-
-.back {
+    .back {
     display: none;
+    }
+
+    .show {
+        display: block;
+    }
+
+    .hide {
+        display: none;
+    }
+
+    .flip__card {
+        transform: rotateY(-360deg);
+        transition: .25s;
+    }
 }
 
-.show {
-    display: block;
-}
 
-.hide {
-    display: none;
-}
-
-.flip__card {
-    transform: rotateY(-360deg)
-}
 
