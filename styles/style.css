@@ -1,11 +1,11 @@
 .matchingcard {
-    background: pink;
+    background: var(--background-green-light);
     height: 40em;
     width: 35em;
 
     transition:all .7s;
 
-    .back {
+    .back {  
     transform: rotateY(180deg);
     display: none;
     }
@@ -17,13 +17,13 @@
     .hide {
         display: none;
     }
-/*     .toggle {
-        transform: rotateY(180deg);
-    } */
 }
 
 .flip__card {
     transform: rotateY(180deg);
+}
+.change_bg {
+    background: var(--background--light);
 }
 
 

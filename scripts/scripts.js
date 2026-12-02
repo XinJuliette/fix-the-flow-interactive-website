@@ -6,6 +6,7 @@ const toggleButton = document.querySelector(".toggle")
 toggleButton.addEventListener('click', (e) =>
 {
     card.classList.toggle('flip__card')
+    card.classList.toggle('change_bg')
 
     frontside.classList.toggle('hide')
     backside.classList.toggle('show')
