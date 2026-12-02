@@ -1,5 +1,10 @@
 .matchingcard {
-    position: center;
+    background: pink;
+    height: 40em;
+    width: 35em;
+
+    transition:all .5s;
+
     .back {
     display: none;
     }
@@ -11,11 +16,10 @@
     .hide {
         display: none;
     }
+}
 
-    .flip__card {
-        transform: rotateY(-360deg);
-        transition: .25s;
-    }
+.flip__card {
+    transform: rotateY(180deg);
 }
 
 
