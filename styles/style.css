@@ -6,6 +6,7 @@
     transition:all .7s;
 
     .back {
+    transform: rotateY(180deg);
     display: none;
     }
 
@@ -16,6 +17,9 @@
     .hide {
         display: none;
     }
+/*     .toggle {
+        transform: rotateY(180deg);
+    } */
 }
 
 .flip__card {
