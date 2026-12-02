@@ -15,6 +15,6 @@
 }
 
 .flip__card {
-    transform: rotateY(-180deg)
+    transform: rotateY(-360deg)
 }
 
