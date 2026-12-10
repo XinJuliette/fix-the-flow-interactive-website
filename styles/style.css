@@ -11,6 +11,8 @@ body {
 
     transition:all .7s;
 
+
+
     .back {  
     transform: rotateY(-180deg);
     display: none;
@@ -19,26 +21,32 @@ body {
     .front {
         display:grid;
         padding: 1em;
+        
 
-        grid-template-rows: 5fr 2fr 2fr;
+        max-height: 35em;
+        grid-template-rows: 5fr 1fr 1fr 1fr 2fr;
         grid-template-columns: 100%;
         grid-template-areas: 
         "quote"
         "mesh"
         "functions"
+        "more"
+        "tools"
         ;
             .quote {
                 grid-area: quote;
 
                 font-size: 2em;
                 text-align: center;
-                color: #294859; /* REPLAE WITH COLOR FROM STYLESHEET */
+                color: #294859; /* REPLAE WITH COLOR  */
             }
             .mesh {
                 grid-area: mesh;
                 
+                justify-self: center;
+                width: fit-content;
                 height:fit-content;
-                padding: 1em;
+                padding: .7em;
                 border-radius: 5em;
                 color: white;
                 background-color: #494949; /* REPLACE WITH COLOR */
@@ -50,14 +58,39 @@ body {
                 font-size: .8em;
                 gap: .5em;
                 justify-self: center;
+                align-self: center;
+            }
+            .togglefront {
+                grid-area: more;
+
+                justify-self: center;
+                width: fit-content;
+                height:fit-content; 
+                border-radius: 5em;       
+                padding:.7em;  
+                color: white;
+                background-color: #494949;  
+            }
+            .matchingtools {
+                grid-area: tools;
+
+                display: flex;
+                gap: .5em;
+                .matchbtn {
+                    background: none;
+                    &:hover,
+                    &:focus,
+                    &:active {
+                        background: none;
+                    }
+                }
             }
     }
 
     /* ALWAYS NEST THIS AFTER THE CARDS OTHERWISE IT DOESNT WORK */
-        .show {
+    .show {
         display: block;
     }
-
     .hide {
         display: none;
     }
