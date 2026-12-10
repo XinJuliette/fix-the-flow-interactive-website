@@ -4,14 +4,15 @@ body {
 .matchingcard {
     background: var(--background-blue-light);
     height: 35em;
-    width: 20em;
+    width: 23em;
     display: block;
     align-content: center;
+    text-align: center;
 
     transition:all .7s;
 
     .back {  
-    transform: rotateY(180deg);
+    transform: rotateY(-180deg);
     display: none;
     }
 
@@ -44,11 +45,19 @@ body {
             .mesh {
                 grid-area: mesh;
                 
+                height:fit-content;
+                padding: 1em;
+                border-radius: 5em;
                 color: white;
                 background-color: #494949; /* REPLACE WITH COLOR */
             }
             .functions {
                 grid-area: functions;
+                display: flex;
+
+                font-size: .8em;
+                gap: .5em;
+                justify-self: center;
             }
     }
 }
