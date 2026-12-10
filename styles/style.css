@@ -14,8 +14,39 @@ body {
 
 
     .back {  
-    transform: rotateY(-180deg);
-    display: none;
+/*     transform: rotateY(-180deg); */
+/*     display: none; */
+        display: grid;
+        padding: 1em;
+
+        max-height: 35em;
+        grid-template-rows:
+        "name"
+        "info photo"
+        "more"
+        "tools"
+        ;
+
+        .name {
+            grid-area: name;
+        }
+        .cardifno {
+            grid-area: info;
+        }
+        .profilepic {
+            grid-area: photo;
+        }
+        .toggleback {
+            grid-area: more;
+        }
+        .matchingtools {
+            grid-area: tools;
+
+            display: flex;
+            gap: .5em;
+        }
+
+
     }
 
     .front {
