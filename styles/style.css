@@ -1,7 +1,12 @@
+body {
+    justify-self: center;
+}
 .matchingcard {
-    background: var(--background-green-light);
-    height: 40em;
-    width: 35em;
+    background: var(--background-blue-light);
+    height: 35em;
+    width: 20em;
+    display: block;
+    align-content: center;
 
     transition:all .7s;
 
@@ -16,6 +21,35 @@
 
     .hide {
         display: none;
+    }
+
+    .front {
+        display:grid;
+        padding: 1em;
+
+        grid-template-rows: 5fr 2fr 2fr;
+        grid-template-columns: 100%;
+        grid-template-areas: 
+        "quote"
+        "mesh"
+        "functions"
+        ;
+            .quote {
+                grid-area: quote;
+
+                font-size: 2em;
+                text-align: center;
+                color: #294859; /* REPLAE WITH COLOR FROM STYLESHEET */
+            }
+            .mesh {
+                grid-area: mesh;
+                
+                color: white;
+                background-color: #494949; /* REPLACE WITH COLOR */
+            }
+            .functions {
+                grid-area: functions;
+            }
     }
 }
 
