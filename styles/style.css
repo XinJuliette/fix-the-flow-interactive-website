@@ -16,14 +16,6 @@ body {
     display: none;
     }
 
-    .show {
-        display: block;
-    }
-
-    .hide {
-        display: none;
-    }
-
     .front {
         display:grid;
         padding: 1em;
@@ -59,6 +51,15 @@ body {
                 gap: .5em;
                 justify-self: center;
             }
+    }
+
+    /* ALWAYS NEST THIS AFTER THE CARDS OTHERWISE IT DOESNT WORK */
+        .show {
+        display: block;
+    }
+
+    .hide {
+        display: none;
     }
 }
 
