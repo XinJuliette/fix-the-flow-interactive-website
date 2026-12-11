@@ -116,6 +116,7 @@ body {
             .quote {
                 grid-area: quote;
 
+                padding: 1em;
                 font-size: 2em;
                 text-align: center;
                 color: var(--text-blue-dark);
@@ -127,6 +128,7 @@ body {
                 width: fit-content;
                 height:fit-content;
                 padding: .7em;
+                font-size: 1.2em;
                 border-radius: 5em;
                 color: var(--text-lightest);
                 background-color: var(--text-darkest)
@@ -135,7 +137,6 @@ body {
                 grid-area: functions;
                 display: flex;
 
-                font-size: .8em;
                 gap: .5em;
                 justify-self: center;
                 align-self: center;
