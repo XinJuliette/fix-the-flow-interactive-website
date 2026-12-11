@@ -14,9 +14,9 @@ body {
 
 
     .back {  
-/*     transform: rotateY(-180deg); */
-/*     display: none; */
-        display: grid;
+    transform: rotateY(-180deg);
+    display: none;
+/*         display: grid; */
         padding: 1em;
 
         max-height: 35em;
@@ -69,7 +69,7 @@ body {
 
                 font-size: 2em;
                 text-align: center;
-                color: #294859; /* REPLAE WITH COLOR  */
+                color: var(--text-blue-dark);
             }
             .mesh {
                 grid-area: mesh;
@@ -79,8 +79,8 @@ body {
                 height:fit-content;
                 padding: .7em;
                 border-radius: 5em;
-                color: white;
-                background-color: #494949; /* REPLACE WITH COLOR */
+                color: var(--text-lightest);
+                background-color: var(--text-darkest)
             }
             .functions {
                 grid-area: functions;
@@ -99,16 +99,19 @@ body {
                 height:fit-content; 
                 border-radius: 5em;       
                 padding:.7em;  
-                color: white;
-                background-color: #494949;  
+                color: var(--text-lightest);
+                background-color: var(--text-darkest)
             }
             .matchingtools {
                 grid-area: tools;
 
                 display: flex;
-                gap: .5em;
                 .matchbtn {
-                    background: none;
+                    background: transparent;
+                    height: fit-content;
+                    width: fit-content;
+
+                    align-self: center;
                     &:hover,
                     &:focus,
                     &:active {
