@@ -12,11 +12,13 @@ body {
     padding: 0;
     transition:all .7s;
 
+    overflow: hidden;
+
 
 
     .back {  
     transform: rotateY(-180deg);
-/*     display: none; */
+    display: none;
         display: grid;
         padding: 1em;
 
@@ -175,7 +177,7 @@ body {
 
     /* ALWAYS NEST THIS AFTER THE CARDS OTHERWISE IT DOESNT WORK */
     .show {
-        display: block;
+/*         display: block; */
     }
     .hide {
         display: none;
