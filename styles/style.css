@@ -18,10 +18,9 @@ body {
 
     .back {  
     transform: rotateY(-180deg);
-    display: none;
-        display: grid;
-        padding: 1em;
 
+        display: grid;
+        padding: 0;
         max-height: 35em;
         grid-template-rows: 2fr 4fr 1fr 1fr 2fr;
         grid-template-columns: 2fr 1fr;
@@ -35,22 +34,22 @@ body {
 
         .name {
             grid-area: name;
+            padding: .5em;
 
             font-size: 1.9em;
-            justify-self: left;
+            justify-self: start;
             align-self: center;
         }
         .cardinfo {
             grid-area: info;
+            padding: 1em;
 
             text-align: left;
-            padding-top: .5em;
-            padding-bottom: .5em;
-
         }
         .profile {
             grid-area: profile;
 
+            justify-self: center;
             height: fit-content;
             width: fit-content;
             
@@ -80,6 +79,11 @@ body {
         }
         .matchingtools {
             grid-area: tools;
+            
+            margin-bottom: -1em;
+
+            text-align: center;
+            text-wrap: wrap;
             
             display: flex;
             background-color: var(--background-light);
