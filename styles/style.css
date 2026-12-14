@@ -157,6 +157,11 @@ body {
             .matchingtools {
                 grid-area: tools;
                 
+                margin-bottom: -1em;
+
+                text-align: center;
+                text-wrap: wrap;
+                
                 display: flex;
                 background-color: var(--background-light);
                 .matchbtn {
@@ -177,7 +182,7 @@ body {
 
     /* ALWAYS NEST THIS AFTER THE CARDS OTHERWISE IT DOESNT WORK */
     .show {
-/*         display: block; */
+        display: grid;
     }
     .hide {
         display: none;
