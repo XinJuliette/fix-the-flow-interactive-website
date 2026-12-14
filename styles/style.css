@@ -153,8 +153,10 @@ body {
             }
             .togglefront {
                 grid-area: more;
-
+                
                 justify-self: center;
+                align-items: center;
+
                 width: fit-content;
                 height:fit-content; 
                 border-radius: 5em;       
