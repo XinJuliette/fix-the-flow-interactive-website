@@ -20,9 +20,9 @@ body {
     transform: rotateY(-180deg);
 
         display: none;
-        padding: 0;
-        max-height: 35em;
-        grid-template-rows: 2fr 4fr 1fr 1fr 2fr;
+        max-width: 100%;
+        max-height: 100%;
+        grid-template-rows: 1fr 4fr 1fr 2fr 2fr;
         grid-template-columns: 2fr 1fr;
         grid-template-areas:
         "name name"
@@ -72,13 +72,14 @@ body {
         .toggleback {
             grid-area: more;
 
+            align-self: center;
             justify-self: center;
             width: fit-content;
             height:fit-content; 
             border-radius: 5em;       
             padding:.7em;  
             color: var(--text-lightest);
-            background-color: var(--text-darkest)
+            background-color: var(--background-pink);
         }
         .matchingtools {
             grid-area: tools;
@@ -159,7 +160,7 @@ body {
                 border-radius: 5em;       
                 padding:.7em;  
                 color: var(--text-lightest);
-                background-color: var(--text-darkest)
+                background-color: var(--background-pink);
             }
             .matchingtools {
                 grid-area: tools;
