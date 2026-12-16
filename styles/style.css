@@ -1,210 +1,137 @@
 body {
-    justify-self: center;
+    padding: 1em;
 }
+
 .matchingcard {
-    background: var(--background-blue-light);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 80% 20%;
+    
+    transform-style: preserve-3d;
+    perspective: 150em;
     height: 35em;
-    width: 23em;
-    display: block;
-    align-content: center;
-    text-align: center;
-    margin: 0;
-    padding: 0;
-    transition:all .7s;
+    width: 24em;
 
-    overflow: hidden; 
+    background: var(--background-blue-light);
+        menu {
+            grid-row-start: 2;
+            grid-column-start: 1;
+            margin: 0;
+            padding: 0;
+            list-style-type: "";
 
-
-
-    .back {  
-    transform: rotateY(-180deg);
-
-        display: none;
-        max-width: 100%;
-        max-height: 100%;
-        grid-template-rows: 1fr 4fr 1fr 2fr 2fr;
-        grid-template-columns: 2fr 1fr;
-        grid-template-areas:
-        "name name"
-        "info photo"
-        "profile photo"
-        "more more"
-        "tools tools"
-        ;
-
-        .name {
-            grid-area: name;
-            padding: .5em;
-
-            font-size: 1.9em;
-            justify-self: start;
-            align-self: center;
-        }
-        .cardinfo {
-            grid-area: info;
+            display: flex;
+            gap: 1em;
+            justify-content: center;
             padding: 1em;
 
-            text-align: left;
-        }
-        .profile {
-            grid-area: profile;
-
-            justify-self: center;
-            height: fit-content;
-            width: fit-content;
-            
             background-color: var(--background-light);
-            box-shadow: 0px 5px 0px var(--button-shadow);
-
-            color: var(--text-darkest);
         }
-        .profilepic {
-            grid-area: photo;
-        
-            height: 100%;
-            object-fit: cover;
-            width: 100%;
-            padding-right: 1em;
-            
-            border-radius: 10em;
-        
-        }
-        .toggleback {
-            grid-area: more;
+    section {
+        grid-area: 1/ 1;
+        padding: 1em;
 
-            align-self: center;
-            justify-self: center;
-            width: fit-content;
-            height:fit-content; 
-            border-radius: 5em;       
-            padding:.7em;  
-            color: var(--text-lightest);
-            background-color: var(--background-pink);
-        }
-        .matchingtools {
-            grid-area: tools;
-            
-            margin-bottom: -1em;
+        transition: .7s;
+        backface-visibility: hidden;
 
-            text-align: center;
-            text-wrap: wrap;
-            
-            display: flex;
-            background-color: var(--background-light);
-            .matchbtn {
-                background: transparent;
-                height: fit-content;
-                width: fit-content;
-
-                color: var(--text-darkest);
-                align-self: center;
-                &:hover,
-                &:focus,
-                &:active {
-                    background: none;
-                }
+            &.back {
+                rotate: y 180deg;
             }
-        }
+
+            .is-open &.back {
+                rotate: y 360deg;
+            }
+
+            .is-open &.front {
+                rotate: y 180deg;
+            }
 
 
-    }
 
-    .front {
-        display:grid;
+        /* CARD GRIDS */
 
-        max-width: 100%;
-        max-height: 100%;
-        grid-template-rows: 5fr 1fr 1fr 1fr 2fr;
-        grid-template-columns: 100%;
-        grid-template-areas: 
-        "quote"
-        "mesh"
-        "functions"
-        "more"
-        "tools"
-        ;
+        &.front {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 5fr 2fr 1fr 2fr;
+            grid-template-areas: 
+            "quote"
+            "mesh"
+            "function"
+            "more"
+            ;
             .quote {
                 grid-area: quote;
-
-                padding: 1em;
-                font-size: 2em;
-                text-align: center;
-                color: var(--text-blue-dark);
             }
             .mesh {
                 grid-area: mesh;
-                
-                justify-self: center;
-                width: fit-content;
-                height:fit-content;
-                padding: .7em;
-                font-size: 1.2em;
-                border-radius: 5em;
-                color: var(--text-lightest);
-                background-color: var(--text-darkest)
             }
             .functions {
-                grid-area: functions;
-                display: flex;
-
-                gap: .5em;
-                justify-self: center;
-                align-self: center;
+                grid-area: function;
             }
             .togglefront {
                 grid-area: more;
-                
-                justify-self: center;
-                align-items: center;
+            }
+        }
+        &.back {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 2fr 4fr 2fr;
+            grid-template-areas: 
+            "name name name"
+            "info info photo"
+            "profile profile photo"
+            "back back back"
+            ;
+
+            .name {
+                grid-area: name;
+            }
+            .cardinfo {
+                grid-area: info;
+            }
+            .profile {
+                grid-area: profile;
+            }
+            .profilepic {
+                grid-area: photo;
+            }
+            .toggleback {
+                grid-area: back;
+            }
+        }
+        /* CARD STYLING */
+        &.front {
+            .quote {
+                font-size: 2em;
+                color: var(--text-blue-darkest);
+            }
+            .mesh {
+                color: var(--background-light);
+                background-color: var(--background-darker);
+                padding: .7em;
+                border-radius: 5em;
 
                 width: fit-content;
-                height:fit-content; 
-                border-radius: 5em;       
-                padding:.7em;  
-                color: var(--text-lightest);
-                background-color: var(--background-pink);
+                padding: 1em;
             }
-            .matchingtools {
-                grid-area: tools;
-                
-                margin-bottom: -1em;
-
-                text-align: center;
-                text-wrap: wrap;
-                
+            .functions {
                 display: flex;
-                background-color: var(--background-light);
-                .matchbtn {
-                    background: transparent;
-                    height: fit-content;
-                    width: fit-content;
-
-                    color: var(--text-darkest);
-                    align-self: center;
-                    &:hover,
-                    &:focus,
-                    &:active {
-                        background: none;
-                    }
-                }
+                gap: .5em;
             }
+        }
+
+        .togglefront, toggleback {
+            color: var(--background-light);
+            background-color: var(--background-pink);
+            border-radius: 5em;
+            padding: .7em;
+            align-content: center;            
+        }
     }
 
-    /* ALWAYS NEST THIS AFTER THE CARDS OTHERWISE IT DOESNT WORK */
-    .show {
-        display: grid;
-    }
-    .hide {
-        display: none;
-    }
 }
 
-.flip__card {
-    transform: rotateY(180deg);
-}
 .change_bg {
-    background: var(--background--light);
+    background: var(--background-light);
 }
-
-
-
