@@ -74,6 +74,30 @@ Zodra de class "is-open" wordt toegevoegd door JavaScript worden de `.front` en 
     }
 ```
 ## Bronnen
+De originele leertaak staat in [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
+
+### Figma Design
+- https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=3407-48541&t=ESQgIHB93kK5txmo-0
+
+Naast mij hebben ook anderen aan dit project gewerkt. Dit zijn de links naar hun werk:
+
+- https://github.com/XinJuliette/fix-the-flow-interactive-website/
+- https://github.com/toonicwesley/fix-the-flow-interactive-website/
+- https://github.com/Davidoo379/fix-the-flow-interactive-website/
+- https://github.com/savannahvdheld/fix-the-flow-interactive-website/
+- https://github.com/SambalSamss/fix-the-flow-interactive-website/
+- https://github.com/Rickd377/fix-the-flow-interactive-website/
+- https://github.com/Chahedddd/fix-the-flow-interactive-website/
+
+
+## Contributors
+- @XinJuliette
+- @ToonicWesley
+- @Davidoo379
+- @savannahvdheld
+- @SambalSamss
+- @Rickd377
+- @Chahedddd
 
 ## Licentie
 
