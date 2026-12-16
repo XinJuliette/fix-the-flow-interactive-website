@@ -15,6 +15,7 @@ body {
 
     margin: 0;
     padding: 0;
+    border-radius: 1.5em;
     background: var(--background-light);
 
 /*     background: var(--background-blue-light); */
@@ -37,6 +38,8 @@ body {
     }
 
     section {
+        border-radius: 1.5em 1.5em 0 0;
+
         grid-area: 1/ 1;
         
         transition: .7s;
@@ -115,7 +118,8 @@ body {
             justify-items: center;
 
             margin: 0;
-            padding: 0;
+            border: 0;
+            padding: 1em;
 
             background: var(--background-blue-light);
             .quote {
@@ -144,27 +148,30 @@ body {
             }
         }
         &.back {
-            .name {
-                font-size: 1.8em;
-            }
-            .profilepic {
-                height: 100%;
-                width: 100%;
-                object-fit: cover;
-                object-position: 65%;
+            margin: 0;
+            border: 0;
+            padding: 1em;
+                .name {
+                    font-size: 1.8em;
+                }
+                .profilepic {
+                    height: 100%;
+                    width: 100%;
+                    object-fit: cover;
+                    object-position: 65%;
 
-                border-radius: 20em;
-                padding: .5em;
-            }
-            .profile {
-                background-color: var(--background-dark);
-                width: fit-content;
-                height: fit-content;
-                border-radius: .5em;
-                box-shadow: 0 .2em var(--text-medium);
-                
-                align-self: center;
-            }
+                    border-radius: 20em;
+                    padding: .5em;
+                }
+                .profile {
+                    background-color: var(--background-dark);
+                    width: fit-content;
+                    height: fit-content;
+                    border-radius: .5em;
+                    box-shadow: 0 .2em var(--text-medium);
+                    
+                    align-self: center;
+                }
         }
 
         .togglefront, .toggleback {
