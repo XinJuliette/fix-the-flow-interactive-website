@@ -13,20 +13,22 @@ body {
     width: 24em;
 
     background: var(--background-blue-light);
-        menu {
-            grid-row-start: 2;
-            grid-column-start: 1;
-            margin: 0;
-            padding: 0;
-            list-style-type: "";
 
-            display: flex;
-            gap: 1em;
-            justify-content: center;
-            padding: 1em;
+    menu {
+        grid-row-start: 2;
+        grid-column-start: 1;
+        margin: 0;
+        padding: 0;
+        list-style-type: "";
 
-            background-color: var(--background-light);
-        }
+        display: flex;
+        gap: 1em;
+        justify-content: center;
+        padding: 1em;
+
+        background-color: var(--background-light);
+    }
+
     section {
         grid-area: 1/ 1;
         padding: 1em;
@@ -104,7 +106,7 @@ body {
         &.front {
             .quote {
                 font-size: 2em;
-                color: var(--text-blue-darkest);
+                color: var(--text-blue-darker);
             }
             .mesh {
                 color: var(--background-light);
