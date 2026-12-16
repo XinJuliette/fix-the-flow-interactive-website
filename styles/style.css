@@ -15,8 +15,9 @@ body {
 
     margin: 0;
     padding: 0;
+    background: var(--background-light);
 
-    background: var(--background-blue-light);
+/*     background: var(--background-blue-light); */
 
     menu {
         grid-row-start: 2;
@@ -82,13 +83,13 @@ body {
         }
         &.back {
             display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-columns: 1fr 1fr;
             grid-template-rows: 2fr 4fr 2fr;
             grid-template-areas: 
-            "name name name"
-            "info info photo"
-            "profile profile photo"
-            "back back back"
+            "name name"
+            "info photo"
+            "profile photo"
+            "back back"
             ;
 
             .name {
@@ -112,6 +113,11 @@ body {
             text-align: center;
             align-content: center;
             justify-items: center;
+
+            margin: 0;
+            padding: 0;
+
+            background: var(--background-blue-light);
             .quote {
                 font-size: 2em;
                 color: var(--text-blue-darker);
@@ -137,13 +143,37 @@ body {
                 gap: .5em;
             }
         }
+        &.back {
+            .name {
+                font-size: 1.8em;
+            }
+            .profilepic {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                object-position: 65%;
 
-        .togglefront, toggleback {
+                border-radius: 20em;
+                padding: .5em;
+            }
+            .profile {
+                background-color: var(--background-dark);
+                width: fit-content;
+                height: fit-content;
+                border-radius: .5em;
+                box-shadow: 0 .2em var(--text-medium);
+                
+                align-self: center;
+            }
+        }
+
+        .togglefront, .toggleback {
             color: var(--background-light);
             background-color: var(--background-pink);
             border-radius: 5em;
             padding: .7em;
-            align-self: center;     
+            align-self: center;   
+            justify-self: center;  
             
             width: fit-content;
             height: fit-content;

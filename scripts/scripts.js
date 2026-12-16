@@ -7,9 +7,7 @@ minderButton.addEventListener("click", toonMinder)
 
 function toonMeer() {
     card.classList.add("is-open");
-    card.classList.add("change_bg")
 }
 function toonMinder() {
     card.classList.remove("is-open");
-    card.classList.remove("change_bg")
 }
