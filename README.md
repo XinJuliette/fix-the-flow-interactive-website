@@ -8,10 +8,15 @@ De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-inter
 <!-- Geef je project een titel en schrijf in één zin wat het is -->
 Laat een kaartje omdraaien zodra iemand erop klikt met behulp van JavaScript
 ## Inhoudsopgave
-    * [Introductie](#introductie)
+* [Introductie](#introductie)
+* [Beschrijving](#beschrijving)
+* [Kenmerken](#kenmerken)
+* [Bronnen](#bronnen)
+* [Licentie](#licentie)
 
 ## Introductie
 Tijdens deze sprint hebben wij ons bezig gehouden met de interactieve onderdelen van de website. Ik heb me gefocust op het om laten draaien van een kaart.
+
 ## Beschrijving
 <!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
 <!-- Voeg een mooie poster visual toe 📸 -->
@@ -27,10 +32,14 @@ Dit was de eerste keer werken met JavaScript voor mij, dus dit was een grote uit
 Al mijn code is te vinden in mijn GitHub:
 https://xinjuliette.github.io/fix-the-flow-interactive-website/
 
-
-
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+Deze code bestaat uit HTML, CSS en JavaScript. Tijdens deze sprint heb ik voor het eerst gewerkt met JavaScript en zelf een script geschreven.
+
+### Button voor omdraaien
+Deze `button` heb ik toegevoegd aan de kaart op zowel de voorkant als de achterkant van de kaart. Mijn hypothese was dat het niet intuïtief was om op de kaart te klikken voor meer informatie. Tijdens een User Test heb ik dit kunnen bewijzen met een van mijn project-partners. Je kunt meer lezen over dit probleem door op de volgende link te klikken: https://github.com/savannahvdheld/fix-the-flow-interactive-website/issues/8#issue-6998106093
+
+Bij mijn eigen User Test op hetzelfde onderdeel had ik al een knop toegevoegd waarop stond "More info", dit maakte het duidelijk genoeg dat er op het kaartje geklikt kon worden. Uit mijn User Test kon ik concluderen dat de `button` toevoegen goed bleek te werken, maar dat de tekst hierop nog beter kon worden. Ook de styling hiervan kon nog verbeterd worden aangezien de `button` op dat moment nog teveel op de MeSH-terms leken. Dit probleem is nu verholpen door de knop uniek te maken en een icoon toe te voegen. Hier kun je meer lezen over de User Test: https://github.com/XinJuliette/fix-the-flow-interactive-website/issues/12#issuecomment-7616500658 
 
 ## Bronnen
 
