@@ -41,6 +41,20 @@ Deze `button` heb ik toegevoegd aan de kaart op zowel de voorkant als de achterk
 
 Bij mijn eigen User Test op hetzelfde onderdeel had ik al een knop toegevoegd waarop stond "More info", dit maakte het duidelijk genoeg dat er op het kaartje geklikt kon worden. Uit mijn User Test kon ik concluderen dat de `button` toevoegen goed bleek te werken, maar dat de tekst hierop nog beter kon worden. Ook de styling hiervan kon nog verbeterd worden aangezien de `button` op dat moment nog teveel op de MeSH-terms leken. Dit probleem is nu verholpen door de knop uniek te maken en een icoon toe te voegen. Hier kun je meer lezen over de User Test: https://github.com/XinJuliette/fix-the-flow-interactive-website/issues/12#issuecomment-7616500658 
 
+### JavaScript
+De uiteindelijke versie van JavaScript is kort en bondig. Ik heb hier een `addEventListener` toegevoegd aan beide knoppen aan de voor- en achterkant. Zodra iemand op de knop klikt wordt er een `function` geactiveerd: de kaart draait om.
+
+Hiervoor heb ik dus op beide `button` een event listener toegevoegd en de functies `toonMeer` en `toonMinder`. Deze functies heb ik daarna gedefinieerd met de volgende code:
+```javascript
+function toonMeer() {
+    card.classList.add("is-open");
+}
+function toonMinder() {
+    card.classList.remove("is-open");
+}
+```
+
+
 ## Bronnen
 
 ## Licentie
